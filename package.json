@@ -1,0 +1,16 @@
+{
+  "name": "alangship-connect",
+  "version": "1.0.0",
+  "description": "AlangShip Connect - MERN Stack Maritime Marketplace, Ship Broking & Contract Management System for Alang-Sosiya",
+  "scripts": {
+    "start": "node start-app.js",
+    "dev": "node start-app.js",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "render:build": "npm --prefix server install && npm --prefix client install --include=dev && npm --prefix client run build",
+    "render:start": "node server/server.js"
+  }
+}
