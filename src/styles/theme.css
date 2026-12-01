@@ -1,0 +1,197 @@
+:root {
+  /* Sovereign Obsidian, Champagne Gold & Platinum Luxury Palette */
+  --bg-abyss: #06070a;
+  --bg-navy: #0b0d13;
+  --bg-slate: rgba(18, 21, 31, 0.88);
+  --bg-elevated: rgba(20, 23, 34, 0.82);
+  --bg-glass: rgba(14, 17, 25, 0.76);
+  --bg-glass-strong: rgba(10, 12, 18, 0.94);
+
+  /* Champagne Gold & Brushed Platinum Accents (variable names preserved + luxury aliases) */
+  --gold-300: #f6e2a5;
+  --gold-400: #e5c158;
+  --gold-500: #d4af37;
+  --gold-600: #b08d28;
+  --copper-500: #d4af37;
+  --copper-600: #a8841f;
+  --copper-glow: rgba(212, 175, 55, 0.26);
+
+  --ocean-400: #cbd5e1;
+  --ocean-500: #94a3b8;
+  --ocean-glow: rgba(212, 175, 55, 0.18);
+
+  --emerald-400: #34d399;
+  --emerald-500: #10b981;
+  --rose-400: #fb7185;
+  --rose-500: #f43f5e;
+
+  /* Text & Hairline Satin Borders */
+  --text-primary: #f7f4ec;
+  --text-secondary: #c8c2b4;
+  --text-muted: #847f73;
+  --border-subtle: rgba(212, 175, 55, 0.14);
+  --border-accent: rgba(229, 193, 88, 0.45);
+  --border-ocean: rgba(212, 175, 55, 0.32);
+
+  /* Editorial Serif + Modern Geometric Sans Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radii & Luxury Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --shadow-card: 0 24px 56px -18px rgba(0, 0, 0, 0.85);
+  --shadow-glow-copper: 0 12px 34px -8px rgba(212, 175, 55, 0.36);
+  --shadow-glow-ocean: 0 12px 34px -8px rgba(212, 175, 55, 0.22);
+
+  /* Layout */
+  --container-max: 1280px;
+  --nav-height: 78px;
+}
+
+/* Champagne Ivory & Brushed Gold Light Mode */
+html[data-theme='light'] {
+  color-scheme: light;
+  --bg-abyss: #f6f2e8;
+  --bg-navy: #efe9da;
+  --bg-slate: rgba(255, 253, 248, 0.9);
+  --bg-elevated: rgba(255, 252, 245, 0.88);
+  --bg-glass: rgba(255, 253, 249, 0.84);
+  --bg-glass-strong: rgba(255, 252, 246, 0.96);
+
+  --gold-300: #8a6412;
+  --gold-400: #9f7518;
+  --gold-500: #b8891e;
+  --gold-600: #8a6412;
+  --copper-500: #b8891e;
+  --copper-600: #946b13;
+  --copper-glow: rgba(184, 137, 30, 0.22);
+
+  --ocean-400: #334155;
+  --ocean-500: #475569;
+
+  --text-primary: #171614;
+  --text-secondary: #4a453c;
+  --text-muted: #787164;
+  --border-subtle: rgba(168, 130, 40, 0.2);
+  --border-accent: rgba(168, 130, 40, 0.48);
+  --border-ocean: rgba(168, 130, 40, 0.34);
+
+  --shadow-card: 0 20px 48px -18px rgba(42, 34, 18, 0.14);
+  --shadow-glow-copper: 0 12px 28px -8px rgba(184, 137, 30, 0.34);
+}
+
+html[data-theme='light'] body {
+  background-image:
+    radial-gradient(circle at 15% 8%, rgba(212, 175, 55, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 86% 18%, rgba(184, 137, 30, 0.1) 0%, transparent 40%),
+    linear-gradient(180deg, #faf7f0 0%, #f3ede0 52%, #efe8d8 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-abyss);
+  color: var(--text-primary);
+  line-height: 1.62;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(circle at 18% 8%, rgba(212, 175, 55, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 84% 18%, rgba(180, 140, 40, 0.07) 0%, transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(45, 55, 82, 0.14) 0%, transparent 50%),
+    linear-gradient(180deg, #050609 0%, #090b10 52%, #050608 100%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+h4 {
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 2px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.page-shell {
+  padding-top: calc(var(--nav-height) + 34px);
+  padding-bottom: 92px;
+  min-height: calc(100vh - 140px);
+}
+
+/* Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-abyss);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}
