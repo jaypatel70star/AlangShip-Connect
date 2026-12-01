@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c884"
+  },
+  "transactionRef": "TXN-ALG-1001",
+  "contract": {
+    "$oid": "6b0dc42d94755e3ab674c882"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "payer": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "payee": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "type": "Earnest Deposit (10%)",
+  "amountUsd": 22547200,
+  "paymentMethod": "Escrow",
+  "status": "Cleared",
+  "paidAt": {
+    "$date": "2026-11-28T18:45:01.118Z"
+  },
+  "notes": "10% MoA deposit cleared via Bank of Baroda Bhavnagar",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.119Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.119Z"
+  },
+  "amountInr": 22547200,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c885"
+  },
+  "transactionRef": "TXN-ALG-1002",
+  "contract": {
+    "$oid": "6b0dc42d94755e3ab674c882"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "payer": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "payee": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "type": "Letter of Credit Settlement",
+  "amountUsd": 202924800,
+  "paymentMethod": "Irrevocable L/C",
+  "status": "Processing",
+  "paidAt": null,
+  "notes": "L/C opened; awaiting Customs NoC & physical beaching",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.119Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.119Z"
+  },
+  "amountInr": 202924800,
+  "__v": 0
+}]

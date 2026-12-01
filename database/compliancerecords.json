@@ -1,0 +1,288 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b0"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83a"
+  },
+  "ihmPartOne": {
+    "verified": true,
+    "certNumber": "IHM-NK-9184521",
+    "verifiedBy": "Class NK",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.128Z"
+    },
+    "notes": ""
+  },
+  "gasFreeHotWork": {
+    "verified": true,
+    "certNumber": "GFC-PESO-4410",
+    "verifiedBy": "PESO Bhavnagar",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.128Z"
+    },
+    "notes": ""
+  },
+  "gmbPlotNoc": {
+    "verified": true,
+    "certNumber": "GMB-ALG-2026-19",
+    "verifiedBy": "Gujarat Maritime Board",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.128Z"
+    },
+    "notes": ""
+  },
+  "customsArrivalNoc": {
+    "verified": true,
+    "certNumber": "CUS-BHV-8812",
+    "verifiedBy": "Customs Alang",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.128Z"
+    },
+    "notes": ""
+  },
+  "gpcbEnvironmentNoc": {
+    "verified": true,
+    "certNumber": "GPCB-HKC-209",
+    "verifiedBy": "GPCB Gujarat",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.128Z"
+    },
+    "notes": ""
+  },
+  "asbestosFreeCert": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "sludgeDisposalPlan": {
+    "verified": true,
+    "certNumber": "GEPIL-SLD-112",
+    "verifiedBy": "GEPIL Alang",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.128Z"
+    },
+    "notes": ""
+  },
+  "readinessScore": 86,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.130Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.130Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b2"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "ihmPartOne": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "gasFreeHotWork": {
+    "verified": true,
+    "certNumber": "GFC-PESO-1011",
+    "verifiedBy": "PESO Bhavnagar",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "gmbPlotNoc": {
+    "verified": true,
+    "certNumber": "GMB-ALG-2026-84",
+    "verifiedBy": "Gujarat Maritime Board",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "customsArrivalNoc": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "gpcbEnvironmentNoc": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "asbestosFreeCert": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "sludgeDisposalPlan": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "readinessScore": 29,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.130Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.130Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b1"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83b"
+  },
+  "ihmPartOne": {
+    "verified": true,
+    "certNumber": "IHM-LR-9231048",
+    "verifiedBy": "Lloyd Register",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "gasFreeHotWork": {
+    "verified": true,
+    "certNumber": "GFC-PESO-5521",
+    "verifiedBy": "PESO Bhavnagar",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "gmbPlotNoc": {
+    "verified": true,
+    "certNumber": "GMB-SOS-2026-V7",
+    "verifiedBy": "Gujarat Maritime Board",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "customsArrivalNoc": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "gpcbEnvironmentNoc": {
+    "verified": true,
+    "certNumber": "GPCB-HKC-314",
+    "verifiedBy": "GPCB Gujarat",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "asbestosFreeCert": {
+    "verified": true,
+    "certNumber": "ASB-CHK-771",
+    "verifiedBy": "SGS Maritime",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:45:01.129Z"
+    },
+    "notes": ""
+  },
+  "sludgeDisposalPlan": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "readinessScore": 71,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.130Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.130Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc5fffbadfd51138192c6"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83e"
+  },
+  "ihmPartOne": {
+    "verified": true,
+    "certNumber": "IHM-9198824",
+    "verifiedBy": "Class NK / Lloyd Register",
+    "verifiedAt": {
+      "$date": "2026-11-30T18:52:47.751Z"
+    },
+    "notes": ""
+  },
+  "gasFreeHotWork": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "readinessScore": 14,
+  "gmbPlotNoc": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "customsArrivalNoc": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "gpcbEnvironmentNoc": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "asbestosFreeCert": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "sludgeDisposalPlan": {
+    "verified": false,
+    "certNumber": "",
+    "verifiedBy": "",
+    "verifiedAt": null,
+    "notes": ""
+  },
+  "createdAt": {
+    "$date": "2026-11-30T18:52:47.753Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:52:47.753Z"
+  },
+  "__v": 0
+}]

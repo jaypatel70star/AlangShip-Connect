@@ -1,0 +1,404 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c898"
+  },
+  "plotNumber": "Plot No. 5",
+  "zone": "Alang Sector",
+  "yardCompany": "Kalthia Ship Breaking Co.",
+  "maxLdtCapacity": 18000,
+  "frontageMeters": 75,
+  "maxDraftMeters": 10.6,
+  "craneCapacityTons": 55,
+  "plotAreaSqM": 3600,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 115,
+    "y": 215,
+    "lat": 21.3962,
+    "lng": 72.1864
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MV Horizon",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c89a"
+  },
+  "plotNumber": "Plot No. 28",
+  "zone": "Alang Sector",
+  "yardCompany": "R.L. Kalthia Ship Breakers",
+  "maxLdtCapacity": 24000,
+  "frontageMeters": 90,
+  "maxDraftMeters": 11.8,
+  "craneCapacityTons": 80,
+  "plotAreaSqM": 4800,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 240,
+    "y": 176,
+    "lat": 21.4034,
+    "lng": 72.1921
+  },
+  "occupancyStatus": "Under Prep",
+  "currentVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83a"
+  },
+  "lastBeachedName": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:53:58.877Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c89c"
+  },
+  "plotNumber": "Plot No. 63",
+  "zone": "Alang Sector",
+  "yardCompany": "Saurashtra Marine Scrap LLP",
+  "maxLdtCapacity": 15000,
+  "frontageMeters": 68,
+  "maxDraftMeters": 9.8,
+  "craneCapacityTons": 45,
+  "plotAreaSqM": 3100,
+  "imperviousFloor": false,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": false,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 370,
+    "y": 142,
+    "lat": 21.4108,
+    "lng": 72.1976
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MV Dawn",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c899"
+  },
+  "plotNumber": "Plot No. 14",
+  "zone": "Alang Sector",
+  "yardCompany": "Leela Green Recycling Pvt. Ltd.",
+  "maxLdtCapacity": 28000,
+  "frontageMeters": 95,
+  "maxDraftMeters": 12.2,
+  "craneCapacityTons": 90,
+  "plotAreaSqM": 5400,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 175,
+    "y": 196,
+    "lat": 21.3996,
+    "lng": 72.1892
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MT Caspian",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c89b"
+  },
+  "plotNumber": "Plot No. 42",
+  "zone": "Alang Sector",
+  "yardCompany": "Priya Blue Industries",
+  "maxLdtCapacity": 32000,
+  "frontageMeters": 110,
+  "maxDraftMeters": 12.8,
+  "craneCapacityTons": 120,
+  "plotAreaSqM": 6800,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 305,
+    "y": 158,
+    "lat": 21.4071,
+    "lng": 72.1948
+  },
+  "occupancyStatus": "Occupied",
+  "currentVessel": {
+    "$oid": "6b0dc42d94755e3ab674c84a"
+  },
+  "lastBeachedName": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:54:04.496Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8a2"
+  },
+  "plotNumber": "Plot No. V-19",
+  "zone": "Sosiya Sector",
+  "yardCompany": "Kathiawar Eco Shipyards",
+  "maxLdtCapacity": 19500,
+  "frontageMeters": 78,
+  "maxDraftMeters": 10.9,
+  "craneCapacityTons": 60,
+  "plotAreaSqM": 3900,
+  "imperviousFloor": false,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": false,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 780,
+    "y": 65,
+    "lat": 21.4344,
+    "lng": 72.217
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MV Orient",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c89d"
+  },
+  "plotNumber": "Plot No. 84",
+  "zone": "Alang Sector",
+  "yardCompany": "Bhavnagar Marine Recyclers LLP",
+  "maxLdtCapacity": 22000,
+  "frontageMeters": 85,
+  "maxDraftMeters": 11.2,
+  "craneCapacityTons": 70,
+  "plotAreaSqM": 4300,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 435,
+    "y": 126,
+    "lat": 21.4146,
+    "lng": 72.2004
+  },
+  "occupancyStatus": "Under Prep",
+  "currentVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "lastBeachedName": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c89e"
+  },
+  "plotNumber": "Plot No. 102",
+  "zone": "Alang Sector",
+  "yardCompany": "Mahavir Ship Breakers",
+  "maxLdtCapacity": 16000,
+  "frontageMeters": 70,
+  "maxDraftMeters": 10.1,
+  "craneCapacityTons": 50,
+  "plotAreaSqM": 3300,
+  "imperviousFloor": false,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": false,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 500,
+    "y": 112,
+    "lat": 21.4184,
+    "lng": 72.2032
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MV Zenith",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8a0"
+  },
+  "plotNumber": "Plot No. V-7",
+  "zone": "Sosiya Sector",
+  "yardCompany": "Shreeji Green Ship Recycling Pvt. Ltd.",
+  "maxLdtCapacity": 35000,
+  "frontageMeters": 120,
+  "maxDraftMeters": 13.4,
+  "craneCapacityTons": 125,
+  "plotAreaSqM": 7400,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 645,
+    "y": 86,
+    "lat": 21.4267,
+    "lng": 72.2102
+  },
+  "occupancyStatus": "Under Prep",
+  "currentVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83b"
+  },
+  "lastBeachedName": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c89f"
+  },
+  "plotNumber": "Plot No. V-2",
+  "zone": "Sosiya Sector",
+  "yardCompany": "Gohilwad Green Yards",
+  "maxLdtCapacity": 26000,
+  "frontageMeters": 92,
+  "maxDraftMeters": 12,
+  "craneCapacityTons": 85,
+  "plotAreaSqM": 5100,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 575,
+    "y": 98,
+    "lat": 21.4228,
+    "lng": 72.2068
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MT Triton",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8a3"
+  },
+  "plotNumber": "Plot No. V-24",
+  "zone": "Sosiya Sector",
+  "yardCompany": "Alang Sovereign Green Plot",
+  "maxLdtCapacity": 40000,
+  "frontageMeters": 135,
+  "maxDraftMeters": 14.2,
+  "craneCapacityTons": 150,
+  "plotAreaSqM": 8600,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 845,
+    "y": 58,
+    "lat": 21.4384,
+    "lng": 72.2206
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MT Apex",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8a1"
+  },
+  "plotNumber": "Plot No. V-12",
+  "zone": "Sosiya Sector",
+  "yardCompany": "Narmada Maritime Recycling",
+  "maxLdtCapacity": 21000,
+  "frontageMeters": 80,
+  "maxDraftMeters": 11.4,
+  "craneCapacityTons": 65,
+  "plotAreaSqM": 4200,
+  "imperviousFloor": true,
+  "beachSlopeRatio": "1:32 Firm Sand",
+  "hkcCertified": true,
+  "gmbPermitStatus": "Active",
+  "coordinates": {
+    "x": 715,
+    "y": 74,
+    "lat": 21.4306,
+    "lng": 72.2136
+  },
+  "occupancyStatus": "Available",
+  "currentVessel": null,
+  "lastBeachedName": "MV Vega",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.126Z"
+  },
+  "__v": 0
+}]

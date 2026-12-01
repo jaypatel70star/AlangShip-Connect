@@ -1,0 +1,94 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c882"
+  },
+  "contractNumber": "ASC-MOA-2026-0101",
+  "offer": {
+    "$oid": "6b0dc42d94755e3ab674c87e"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "buyer": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "agreedPricePerLdt": 41600,
+  "ldt": 5420,
+  "totalContractValue": 225472000,
+  "exchangeRateInr": 84.5,
+  "brokerageRate": 1.5,
+  "brokerageAmount": 3382080,
+  "alangPlotNumber": "Plot No. 84, Alang",
+  "paymentTerms": "10% Escrow + 90% L/C on Arrival",
+  "deliveryLocation": "Alang-Sosiya Ship Recycling Yard, Bhavnagar, Gujarat, India",
+  "irrevocableLcCommission": {
+    "enabled": true,
+    "commissionPct": 1.5,
+    "escrowBank": "Bank of Baroda (Bhavnagar Trade Finance)",
+    "splitInstructionCode": "SWIFT MT700 — IRREVOCABLE COMMISSION SPLIT",
+    "lcNumber": "BOB-LC-2026-88412"
+  },
+  "buyerSigned": true,
+  "buyerSignedAt": {
+    "$date": "2026-11-27T18:45:01.116Z"
+  },
+  "sellerSigned": true,
+  "sellerSignedAt": {
+    "$date": "2026-11-28T18:45:01.116Z"
+  },
+  "brokerVerified": true,
+  "brokerVerifiedAt": {
+    "$date": "2026-11-28T18:45:01.116Z"
+  },
+  "milestones": {
+    "moaSigned": {
+      "done": true,
+      "date": {
+        "$date": "2026-11-28T18:45:01.116Z"
+      },
+      "note": "Executed by both parties"
+    },
+    "gmbClearance": {
+      "done": true,
+      "date": {
+        "$date": "2026-11-29T18:45:01.116Z"
+      },
+      "note": "GMB Plot 84 permission granted"
+    },
+    "customsNoC": {
+      "done": false,
+      "date": null,
+      "note": ""
+    },
+    "gasFreeCert": {
+      "done": false,
+      "date": null,
+      "note": ""
+    },
+    "beachingCompleted": {
+      "done": false,
+      "date": null,
+      "note": ""
+    },
+    "finalPayout": {
+      "done": false,
+      "date": null,
+      "note": ""
+    }
+  },
+  "status": "In Progress",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.117Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.117Z"
+  },
+  "totalContractValueInr": 225472000,
+  "__v": 0
+}]

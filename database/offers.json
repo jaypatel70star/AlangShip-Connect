@@ -1,0 +1,158 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c87a"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83b"
+  },
+  "buyer": {
+    "$oid": "6b0dc42c94755e3ab674c831"
+  },
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "offerPricePerLdt": 44400,
+  "totalOfferAmount": 728160000,
+  "brokerageRate": 1.5,
+  "brokerageAmount": 10922400,
+  "alangPlotNumber": "Plot No. V-7, Sosiya",
+  "paymentTerms": "100% Irrevocable L/C at Sight",
+  "proposedBeachingTide": "Spring Tide - Early Dec 2026",
+  "ncndAccepted": true,
+  "ncndReference": "",
+  "status": "Countered",
+  "lastActionBy": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "negotiationHistory": [
+    {
+      "senderId": {
+        "$oid": "6b0dc42c94755e3ab674c831"
+      },
+      "senderName": "Rajeshbhai Patel (Shreeji Green Ship Recycling Pvt. Ltd.)",
+      "senderRole": "buyer",
+      "action": "Offer",
+      "pricePerLdt": 43500,
+      "totalAmount": 713400000,
+      "message": "Firm offer for Plot V-7 Sosiya (HKC Green Yard). 100% L/C via SBI Bhavnagar.",
+      "_id": {
+        "$oid": "6b0dc42d94755e3ab674c87b"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T18:45:01.112Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T18:45:01.112Z"
+      }
+    },
+    {
+      "senderId": {
+        "$oid": "6b0dc42c94755e3ab674c830"
+      },
+      "senderName": "Capt. Vikramaditya Mehta (OceanGuard Maritime Pte. Ltd.)",
+      "senderRole": "owner",
+      "action": "Counter",
+      "pricePerLdt": 44400,
+      "totalAmount": 728160000,
+      "message": "Gas-free cert & 24.2T bronze propeller included. Can close today at ₹44,400/LDT.",
+      "_id": {
+        "$oid": "6b0dc42d94755e3ab674c87c"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T18:45:01.112Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T18:45:01.112Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.113Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.113Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c87e"
+  },
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "buyer": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "offerPricePerLdt": 41600,
+  "totalOfferAmount": 225472000,
+  "brokerageRate": 1.5,
+  "brokerageAmount": 3382080,
+  "alangPlotNumber": "Plot No. 84, Alang",
+  "paymentTerms": "10% Escrow + 90% L/C on Arrival",
+  "proposedBeachingTide": "Current Spring Tide Window",
+  "ncndAccepted": true,
+  "ncndReference": "",
+  "status": "Accepted",
+  "lastActionBy": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "negotiationHistory": [
+    {
+      "senderId": {
+        "$oid": "6b0dc42c94755e3ab674c832"
+      },
+      "senderName": "Devendra Gohil (Bhavnagar Marine Recyclers LLP)",
+      "senderRole": "buyer",
+      "action": "Offer",
+      "pricePerLdt": 41600,
+      "totalAmount": 225472000,
+      "message": "Ready for immediate beaching at Plot 84 Alang.",
+      "_id": {
+        "$oid": "6b0dc42d94755e3ab674c87f"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T18:45:01.115Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T18:45:01.115Z"
+      }
+    },
+    {
+      "senderId": {
+        "$oid": "6b0dc42c94755e3ab674c830"
+      },
+      "senderName": "Capt. Vikramaditya Mehta (OceanGuard Maritime Pte. Ltd.)",
+      "senderRole": "owner",
+      "action": "Accept",
+      "pricePerLdt": 41600,
+      "totalAmount": 225472000,
+      "message": "Accepted! MoA issued for Plot 84 delivery.",
+      "_id": {
+        "$oid": "6b0dc42d94755e3ab674c880"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T18:45:01.115Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T18:45:01.115Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.115Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.115Z"
+  },
+  "__v": 0
+}]

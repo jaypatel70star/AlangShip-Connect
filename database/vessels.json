@@ -1,0 +1,1950 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c83e"
+  },
+  "name": "MV Pacific Auto Carrier",
+  "imoNumber": "IMO 9198824",
+  "vesselType": "Ro-Ro / Car Carrier",
+  "flag": "Bahamas",
+  "buildYear": 2002,
+  "builder": "Shin Kurushima Dockyard",
+  "ldt": 11250,
+  "dwt": 19800,
+  "lengthOverall": 199,
+  "beam": 32.2,
+  "draft": 9.6,
+  "askingPricePerLdt": 44800,
+  "totalAskingPrice": 504000000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Colombo Anchorage",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Cold Lay-Up",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "roro",
+  "imageUrl": "",
+  "description": "11-deck Pure Car & Truck Carrier offering high yield of uniform thin-gauge steel sheets, hydraulic stern ramp machinery, and auxiliary ventilation equipment.",
+  "specifications": {
+    "mainEngine": "Mitsubishi 7UEC60LS (14,200 kW)",
+    "propeller": "Ni-Al Bronze 5-Blade",
+    "steelGrade": "Uniform Re-rollable Deck Plate",
+    "generators": "3 x Daihatsu 6DK-20"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 64,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 3,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 27000000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 163,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c83b"
+  },
+  "name": "MT Kathiawar Voyager",
+  "imoNumber": "IMO 9231048",
+  "vesselType": "Oil Tanker",
+  "flag": "Liberia",
+  "buildYear": 2003,
+  "builder": "Hyundai Heavy Industries, Ulsan",
+  "ldt": 16400,
+  "dwt": 105800,
+  "lengthOverall": 244,
+  "beam": 42,
+  "draft": 14.8,
+  "askingPricePerLdt": 45500,
+  "totalAskingPrice": 746200000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Fujairah Anchorage (En Route Alang)",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Under Negotiation",
+  "imageTheme": "tanker",
+  "imageUrl": "",
+  "description": "Aframax double-hull crude tanker with certified gas-free status for hot work and substantial stainless-steel heating coils and cargo manifold piping.",
+  "specifications": {
+    "mainEngine": "Hyundai-B&W 6S60MC (13,560 kW)",
+    "propeller": "Cu-Ni-Al Bronze 4-Blade (24.2 MT)",
+    "steelGrade": "Double-Hull High-Tensile Marine Steel",
+    "generators": "3 x Hyundai Himsen 6H21/32"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 61,
+    "stainlessAlloyPct": 18,
+    "meltingScrapPct": 9.5,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 52480000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 218,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "name": "MV Gulf Meridian",
+  "imoNumber": "IMO 9095114",
+  "vesselType": "General Cargo",
+  "flag": "Saint Kitts & Nevis",
+  "buildYear": 1996,
+  "builder": "Dalian Shipyard",
+  "ldt": 5420,
+  "dwt": 18500,
+  "lengthOverall": 148,
+  "beam": 22.4,
+  "draft": 9.1,
+  "askingPricePerLdt": 42100,
+  "totalAskingPrice": 228182000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Kandla Anchorage, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Under Tow",
+  "greenPassport": false,
+  "status": "Contracted",
+  "imageTheme": "cargo",
+  "imageUrl": "",
+  "description": "Tween-deck general cargo carrier with twin derricks and clean holds, scheduled for upcoming spring tide beaching at Alang.",
+  "specifications": {
+    "mainEngine": "B&W 5L50MC (6,600 kW)",
+    "propeller": "Manganese Bronze 4-Blade (9.5 MT)",
+    "steelGrade": "Mild Steel Plate & Heavy Beams",
+    "generators": "3 x Cummins KTA19-G2"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 65,
+    "stainlessAlloyPct": 3,
+    "meltingScrapPct": 18,
+    "nonFerrousPct": 3,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 13550000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 95,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c83c"
+  },
+  "name": "MV Saurashtra Express",
+  "imoNumber": "IMO 9167730",
+  "vesselType": "Container Ship",
+  "flag": "Marshall Islands",
+  "buildYear": 1999,
+  "builder": "Samsung Heavy Industries",
+  "ldt": 12300,
+  "dwt": 38200,
+  "lengthOverall": 210,
+  "beam": 29.8,
+  "draft": 11.5,
+  "askingPricePerLdt": 46300,
+  "totalAskingPrice": 569490000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Pipavav Outer Waters, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "As-Is Where-Is",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "container",
+  "imageUrl": "",
+  "description": "2,800 TEU cellular container ship positioned 45 nautical miles off Alang. Heavy copper cabling, Sulzer 7RTA72U main engine, and spare bronze propeller onboard.",
+  "specifications": {
+    "mainEngine": "Wartsila Sulzer 7RTA72U (21,560 kW)",
+    "propeller": "Bronze Fixed Pitch + 1 Spare Blade Set",
+    "steelGrade": "AH36 Heavy Deck & Hatch Coaming Steel",
+    "generators": "4 x Wartsila 6L20 (960 kW)"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 66,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 17,
+    "nonFerrousPct": 4,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 31980000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 184,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c841"
+  },
+  "name": "MT Sabarmati Sovereign",
+  "imoNumber": "IMO 9258812",
+  "vesselType": "Oil Tanker",
+  "flag": "Marshall Islands",
+  "buildYear": 2004,
+  "builder": "Daewoo Shipbuilding, South Korea",
+  "ldt": 24800,
+  "dwt": 159400,
+  "lengthOverall": 274,
+  "beam": 48,
+  "draft": 16.4,
+  "askingPricePerLdt": 46200,
+  "totalAskingPrice": 1145760000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Fujairah Anchorage (En Route Alang)",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "tanker",
+  "imageUrl": "",
+  "description": "Suezmax double-hull crude oil tanker with inert gas purged tanks, stainless cargo heating coils, and heavy engine-room copper recovery.",
+  "specifications": {
+    "mainEngine": "HSD-MAN B&W 6S70MC-C (18,660 kW)",
+    "propeller": "Cu-Ni-Al Bronze 4-Blade (31.5 MT)",
+    "steelGrade": "High-Tensile AH36 Double-Hull Plate",
+    "generators": "3 x Ssangyong-MAN 7L23/30H"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 61,
+    "stainlessAlloyPct": 18,
+    "meltingScrapPct": 9.5,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 79360000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 282,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:51:09.514Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c840"
+  },
+  "name": "MV Khambhat Pioneer",
+  "imoNumber": "IMO 9172245",
+  "vesselType": "Bulk Carrier",
+  "flag": "Liberia",
+  "buildYear": 2002,
+  "builder": "Tsuneishi Shipbuilding, Japan",
+  "ldt": 13450,
+  "dwt": 76200,
+  "lengthOverall": 225,
+  "beam": 32.2,
+  "draft": 13.8,
+  "askingPricePerLdt": 44600,
+  "totalAskingPrice": 599870000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Alang Outer Anchorage, Bhavnagar",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "bulk",
+  "imageUrl": "",
+  "description": "Panamax gearless bulk carrier anchored off Bhavnagar with full HKC IHM certification, 7 clean holds, and heavy Japanese marine plate.",
+  "specifications": {
+    "mainEngine": "MAN B&W 7S50MC (10,010 kW)",
+    "propeller": "Ni-Al Bronze 4-Blade (19.2 MT)",
+    "steelGrade": "Japanese Class NK Grade A/AH36",
+    "generators": "3 x Yanmar 6N21AL (640 kW)"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 73,
+    "stainlessAlloyPct": 1,
+    "meltingScrapPct": 14,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10.5,
+    "machineryLotValueInr": 24882500
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 118,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c83a"
+  },
+  "name": "MV Arabian Horizon",
+  "imoNumber": "IMO 9184521",
+  "vesselType": "Bulk Carrier",
+  "flag": "Panama",
+  "buildYear": 2001,
+  "builder": "Oshima Shipbuilding, Japan",
+  "ldt": 9850,
+  "dwt": 52400,
+  "lengthOverall": 190,
+  "beam": 32.2,
+  "draft": 11.4,
+  "askingPricePerLdt": 44100,
+  "totalAskingPrice": 434385000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Alang Outer Anchorage, Bhavnagar",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "bulk",
+  "imageUrl": "",
+  "description": "Supramax bulk carrier arriving Alang outer anchorage with complete IHM Green Passport documentation, intact cargo gear (4 x 30T cranes), and high-grade Japanese hull steel.",
+  "specifications": {
+    "mainEngine": "MAN B&W 6S50MC-C (9,480 kW)",
+    "propeller": "Ni-Al Bronze 4-Blade (16.4 MT)",
+    "steelGrade": "Japanese NK Grade A/AH36 Plate",
+    "generators": "3 x Yanmar 6N18AL (520 kW each)"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 73,
+    "stainlessAlloyPct": 1,
+    "meltingScrapPct": 14,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10.5,
+    "machineryLotValueInr": 18222500
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 142,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c83f"
+  },
+  "name": "MT Narmada Gas",
+  "imoNumber": "IMO 9144029",
+  "vesselType": "LPG / LNG Carrier",
+  "flag": "Panama",
+  "buildYear": 2000,
+  "builder": "Kawasaki Heavy Industries",
+  "ldt": 14100,
+  "dwt": 26400,
+  "lengthOverall": 179,
+  "beam": 27.6,
+  "draft": 10.4,
+  "askingPricePerLdt": 47500,
+  "totalAskingPrice": 669750000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Alang Outer Anchorage, Bhavnagar",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "gas",
+  "imageUrl": "",
+  "description": "Fully purged & nitrogen-inerted LPG carrier with high-nickel cryogenic tank steel and premium non-ferrous valves & compressors.",
+  "specifications": {
+    "mainEngine": "Kawasaki-MAN B&W 6S50MC",
+    "propeller": "Ni-Al Bronze (15.1 MT)",
+    "steelGrade": "Low-Temp Nickel Alloy & Marine Grade Steel",
+    "generators": "3 x Yanmar 8N21AL"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 56,
+    "stainlessAlloyPct": 20,
+    "meltingScrapPct": 11,
+    "nonFerrousPct": 3,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 50760000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 204,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c844"
+  },
+  "name": "MV Porbandar Carrier",
+  "imoNumber": "IMO 9227741",
+  "vesselType": "Ro-Ro / Car Carrier",
+  "flag": "Bahamas",
+  "buildYear": 2003,
+  "builder": "Mitsubishi Heavy Industries, Kobe",
+  "ldt": 10800,
+  "dwt": 18400,
+  "lengthOverall": 192,
+  "beam": 32,
+  "draft": 9.2,
+  "askingPricePerLdt": 45100,
+  "totalAskingPrice": 487080000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Alang Outer Anchorage, Bhavnagar",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Cold Lay-Up",
+  "greenPassport": true,
+  "status": "Under Negotiation",
+  "imageTheme": "roro",
+  "imageUrl": "",
+  "description": "10-deck car carrier featuring uniform re-rollable Japanese steel plates, MacGregor stern ramp hydraulics, and HKC Green Passport.",
+  "specifications": {
+    "mainEngine": "Mitsubishi 8UEC52LS (11,500 kW)",
+    "propeller": "Ni-Al Bronze 5-Blade (15.8 MT)",
+    "steelGrade": "Uniform Thin-Gauge Re-rollable Plate",
+    "generators": "3 x Daihatsu 6DK-20 (720 kW)"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 64,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 3,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 25920000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 151,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c845"
+  },
+  "name": "MT Tapi Cryo",
+  "imoNumber": "IMO 9194408",
+  "vesselType": "LPG / LNG Carrier",
+  "flag": "Singapore",
+  "buildYear": 2001,
+  "builder": "Mitsubishi Heavy Industries, Nagasaki",
+  "ldt": 18900,
+  "dwt": 49200,
+  "lengthOverall": 230,
+  "beam": 36.6,
+  "draft": 11.4,
+  "askingPricePerLdt": 49400,
+  "totalAskingPrice": 933660000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Hazira Anchorage, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "gas",
+  "imageUrl": "",
+  "description": "Fully refrigerated VLGC with nitrogen-inerted cargo tanks, high-nickel cryogenic alloy steel, and stainless cargo compressors.",
+  "specifications": {
+    "mainEngine": "Mitsubishi 7UEC60LS (12,400 kW)",
+    "propeller": "Cu-Ni-Al Bronze 4-Blade (21.0 MT)",
+    "steelGrade": "Cryogenic Nickel-Alloy & AH36 Hull Steel",
+    "generators": "3 x Yanmar 8N21AL-EV"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 56,
+    "stainlessAlloyPct": 20,
+    "meltingScrapPct": 11,
+    "nonFerrousPct": 3,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 68040000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 239,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c846"
+  },
+  "name": "OSV Bombay Rig Support",
+  "imoNumber": "IMO 9281140",
+  "vesselType": "Offshore Supply",
+  "flag": "India",
+  "buildYear": 2006,
+  "builder": "Cochin Shipyard, India",
+  "ldt": 2950,
+  "dwt": 3400,
+  "lengthOverall": 76,
+  "beam": 17.5,
+  "draft": 6.2,
+  "askingPricePerLdt": 43800,
+  "totalAskingPrice": 129210000,
+  "listingCategory": "Sale & Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Tug & Towing Charter",
+    "dailyRateInr": 425000,
+    "monthlyRateInr": 11050000,
+    "securityDepositInr": 1500000,
+    "minRentalDays": 10,
+    "crewIncluded": true,
+    "homePort": "Mumbai / Alang Anchorage"
+  },
+  "currentLocation": "Mumbai High Offshore (En Route Alang)",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "offshore",
+  "imageUrl": "",
+  "description": "Anchor Handling Tug Supply (AHTS) vessel with twin Schottel azimuth thrusters, 250T towing winch, and high-copper diesel-electric switchboards.",
+  "specifications": {
+    "mainEngine": "2 x Wartsila 8L26 (5,440 kW Total)",
+    "propeller": "Twin Controllable Pitch in Kort Nozzles",
+    "steelGrade": "Heavy Ice-Class Reinforced Hull Steel",
+    "generators": "2 x Caterpillar 3512B"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 60,
+    "stainlessAlloyPct": 5,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 4,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 9145000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 88,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c847"
+  },
+  "name": "MV Malabar Bulk",
+  "imoNumber": "IMO 9152293",
+  "vesselType": "Bulk Carrier",
+  "flag": "Panama",
+  "buildYear": 1998,
+  "builder": "NKK Corporation, Tsu",
+  "ldt": 21400,
+  "dwt": 171200,
+  "lengthOverall": 289,
+  "beam": 45,
+  "draft": 17.6,
+  "askingPricePerLdt": 45900,
+  "totalAskingPrice": 982260000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Colombo Anchorage",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "As-Is Where-Is",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "bulk",
+  "imageUrl": "",
+  "description": "Capesize ore/coal carrier offering massive heavy plate steel yield suited for premier deep-draft Alang recycling plots.",
+  "specifications": {
+    "mainEngine": "MES-MAN B&W 6S70MC (16,860 kW)",
+    "propeller": "Ni-Al Bronze 4-Blade (28.4 MT)",
+    "steelGrade": "Extra-Heavy Grade D/DH36 Ore Carrier Plate",
+    "generators": "3 x Daihatsu 6DL-24"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 73,
+    "stainlessAlloyPct": 1,
+    "meltingScrapPct": 14,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10.5,
+    "machineryLotValueInr": 39590000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 195,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c848"
+  },
+  "name": "MT Girnar Crude",
+  "imoNumber": "IMO 9204451",
+  "vesselType": "Oil Tanker",
+  "flag": "Liberia",
+  "buildYear": 2002,
+  "builder": "STX Shipbuilding, Jinhae",
+  "ldt": 8900,
+  "dwt": 47200,
+  "lengthOverall": 183,
+  "beam": 32.2,
+  "draft": 12.1,
+  "askingPricePerLdt": 44900,
+  "totalAskingPrice": 399610000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Kandla Anchorage, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "tanker",
+  "imageUrl": "",
+  "description": "MR2 product tanker with epoxy-coated tanks, certified gas-free for hot work, and high recovery value from stainless cargo pumps.",
+  "specifications": {
+    "mainEngine": "STX-MAN B&W 6S50MC (9,480 kW)",
+    "propeller": "Ni-Al Bronze 4-Blade (13.6 MT)",
+    "steelGrade": "Marine Grade A/AH36 Plate",
+    "generators": "3 x Hyundai Himsen 5H21/32"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 61,
+    "stainlessAlloyPct": 18,
+    "meltingScrapPct": 9.5,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 28480000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 132,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c849"
+  },
+  "name": "MV Cochin Express",
+  "imoNumber": "IMO 9139980",
+  "vesselType": "Container Ship",
+  "flag": "Antigua & Barbuda",
+  "buildYear": 1997,
+  "builder": "Gdynia Shipyard, Poland",
+  "ldt": 7600,
+  "dwt": 22900,
+  "lengthOverall": 178,
+  "beam": 28.2,
+  "draft": 10.5,
+  "askingPricePerLdt": 45600,
+  "totalAskingPrice": 346560000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Mundra Outer Anchorage, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "As-Is Where-Is",
+  "greenPassport": false,
+  "status": "Available",
+  "imageTheme": "container",
+  "imageUrl": "",
+  "description": "Geared 1,700 TEU feeder container ship equipped with three 40T Liebherr cranes and dense copper distribution cabling.",
+  "specifications": {
+    "mainEngine": "Sulzer 6RTA62U (13,320 kW)",
+    "propeller": "Bronze 4-Blade Fixed Pitch (14.2 MT)",
+    "steelGrade": "European Grade A/AH36 Structural Steel",
+    "generators": "3 x Sulzer 6S20 (840 kW)"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 66,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 17,
+    "nonFerrousPct": 4,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 19760000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 108,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c84a"
+  },
+  "name": "MV Mundra Star",
+  "imoNumber": "IMO 9063318",
+  "vesselType": "General Cargo",
+  "flag": "Panama",
+  "buildYear": 1994,
+  "builder": "Miho Shipyard, Shimizu",
+  "ldt": 6150,
+  "dwt": 21400,
+  "lengthOverall": 154,
+  "beam": 23.6,
+  "draft": 9.6,
+  "askingPricePerLdt": 42600,
+  "totalAskingPrice": 261990000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Alang Plot Waiting Zone",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Beached",
+  "imageTheme": "cargo",
+  "imageUrl": "",
+  "description": "Heavy-lift general cargo vessel recently beached at Alang-Sosiya during peak spring tide under GMB safety supervision.",
+  "specifications": {
+    "mainEngine": "Hanshin 6LF58 (4,413 kW)",
+    "propeller": "Manganese Bronze (10.2 MT)",
+    "steelGrade": "Japanese Mild & High-Tensile Steel",
+    "generators": "3 x Yanmar S165L"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 65,
+    "stainlessAlloyPct": 3,
+    "meltingScrapPct": 18,
+    "nonFerrousPct": 3,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 15375000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 167,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c84b"
+  },
+  "name": "MV Konkan Auto Bridge",
+  "imoNumber": "IMO 9240019",
+  "vesselType": "Ro-Ro / Car Carrier",
+  "flag": "Panama",
+  "buildYear": 2004,
+  "builder": "Toyohashi Shipbuilding, Japan",
+  "ldt": 12100,
+  "dwt": 21500,
+  "lengthOverall": 199,
+  "beam": 32.2,
+  "draft": 9.8,
+  "askingPricePerLdt": 45400,
+  "totalAskingPrice": 549340000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Pipavav Outer Waters, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Cold Lay-Up",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "roro",
+  "imageUrl": "",
+  "description": "12-deck vehicle carrier delivering clean flat re-rollable deck plates and high-capacity bow/stern thruster machinery.",
+  "specifications": {
+    "mainEngine": "Kobe-Mitsubishi 7UEC60LS (14,300 kW)",
+    "propeller": "Ni-Al Bronze 5-Blade (17.0 MT)",
+    "steelGrade": "Japanese Thin-Gauge Re-rollable Plate",
+    "generators": "3 x Daihatsu 6DK-20"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 64,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 3,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 29040000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 144,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c842"
+  },
+  "name": "MV Dwarka Odyssey",
+  "imoNumber": "IMO 9210477",
+  "vesselType": "Container Ship",
+  "flag": "Panama",
+  "buildYear": 2001,
+  "builder": "Hyundai Heavy Industries, Ulsan",
+  "ldt": 15600,
+  "dwt": 51800,
+  "lengthOverall": 262,
+  "beam": 32.2,
+  "draft": 12.6,
+  "askingPricePerLdt": 47100,
+  "totalAskingPrice": 734760000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Pipavav Outer Waters, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "As-Is Where-Is",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "container",
+  "imageUrl": "",
+  "description": "4,200 TEU Panamax container vessel with substantial reefer power cabling, twin bow thruster motors, and spare bronze propeller blades.",
+  "specifications": {
+    "mainEngine": "Hyundai-Sulzer 8RTA96C (43,920 kW)",
+    "propeller": "Ni-Al Bronze 6-Blade (34.0 MT)",
+    "steelGrade": "Heavy Hatch Coaming & Cell Guide Steel",
+    "generators": "4 x Hyundai Himsen 8H25/33"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 66,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 17,
+    "nonFerrousPct": 4,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 40560000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 192,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c843"
+  },
+  "name": "MV Veraval Trader",
+  "imoNumber": "IMO 9084112",
+  "vesselType": "General Cargo",
+  "flag": "Comoros",
+  "buildYear": 1995,
+  "builder": "Guangzhou Shipyard",
+  "ldt": 4850,
+  "dwt": 14200,
+  "lengthOverall": 138,
+  "beam": 20.8,
+  "draft": 8.6,
+  "askingPricePerLdt": 41400,
+  "totalAskingPrice": 200790000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Veraval Outer Roads, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Under Tow",
+  "greenPassport": false,
+  "status": "Available",
+  "imageTheme": "cargo",
+  "imageUrl": "",
+  "description": "Compact geared general cargo carrier positioned near Veraval, ideal for medium-capacity Alang plots seeking rapid cutting turnaround.",
+  "specifications": {
+    "mainEngine": "MAN B&W 6L42MC (5,980 kW)",
+    "propeller": "Manganese Bronze 4-Blade (8.1 MT)",
+    "steelGrade": "Mild Marine Structural Steel",
+    "generators": "3 x Cummins NTA855-G2"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 65,
+    "stainlessAlloyPct": 3,
+    "meltingScrapPct": 18,
+    "nonFerrousPct": 3,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 12125000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 74,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c84e"
+  },
+  "name": "MV Deccan Ore",
+  "imoNumber": "IMO 9118874",
+  "vesselType": "Bulk Carrier",
+  "flag": "Saint Vincent",
+  "buildYear": 1997,
+  "builder": "Hakodate Dock, Japan",
+  "ldt": 8250,
+  "dwt": 45100,
+  "lengthOverall": 185,
+  "beam": 30.5,
+  "draft": 11.2,
+  "askingPricePerLdt": 43900,
+  "totalAskingPrice": 362175000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Gopalpur Anchorage (En Route Alang)",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "As-Is Where-Is",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "bulk",
+  "imageUrl": "",
+  "description": "Handymax geared bulk carrier with four 25T deck cranes, double-bottom ballast tanks, and clean heavy hull plating.",
+  "specifications": {
+    "mainEngine": "Mitsubishi 6UEC52LA (7,060 kW)",
+    "propeller": "Ni-Al Bronze 4-Blade (13.1 MT)",
+    "steelGrade": "Japanese Class NK Grade A Steel",
+    "generators": "3 x Yanmar 6N165L-EN"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 73,
+    "stainlessAlloyPct": 1,
+    "meltingScrapPct": 14,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10.5,
+    "machineryLotValueInr": 15262500
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 112,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c84f"
+  },
+  "name": "MT Jamnagar Chemical",
+  "imoNumber": "IMO 9261195",
+  "vesselType": "Oil Tanker",
+  "flag": "Norway",
+  "buildYear": 2005,
+  "builder": "Kvaerner Floro, Norway",
+  "ldt": 6850,
+  "dwt": 21800,
+  "lengthOverall": 162,
+  "beam": 25.6,
+  "draft": 10.1,
+  "askingPricePerLdt": 48800,
+  "totalAskingPrice": 334280000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Sikka Outer Waters, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "tanker",
+  "imageUrl": "",
+  "description": "Duplex stainless-steel chemical parcel tanker offering extraordinary scrap value from 24 solid stainless cargo tanks and Framo pumps.",
+  "specifications": {
+    "mainEngine": "Wartsila 8L46B (7,800 kW)",
+    "propeller": "Cu-Ni-Al Bronze CPP (12.8 MT)",
+    "steelGrade": "Duplex Stainless Steel Tanks + Marine AH36",
+    "generators": "3 x Wartsila 6L20"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 61,
+    "stainlessAlloyPct": 18,
+    "meltingScrapPct": 9.5,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 21920000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 289,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c850"
+  },
+  "name": "MV Tuticorin Box",
+  "imoNumber": "IMO 9180092",
+  "vesselType": "Container Ship",
+  "flag": "Liberia",
+  "buildYear": 2000,
+  "builder": "Hanjin Heavy Industries, Busan",
+  "ldt": 13900,
+  "dwt": 44600,
+  "lengthOverall": 242,
+  "beam": 32.2,
+  "draft": 12,
+  "askingPricePerLdt": 46700,
+  "totalAskingPrice": 649130000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Colombo Anchorage",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "As-Is Where-Is",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "container",
+  "imageUrl": "",
+  "description": "3,400 TEU gearless container vessel en route from Colombo to Bhavnagar with intact generator sets and heavy hatch-cover steel.",
+  "specifications": {
+    "mainEngine": "Hanjin-Sulzer 8RTA84C (32,400 kW)",
+    "propeller": "Ni-Al Bronze 5-Blade (26.5 MT)",
+    "steelGrade": "High-Tensile AH36 Deck & Hull Steel",
+    "generators": "4 x Ssangyong-MAN 6L28/32H"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 66,
+    "stainlessAlloyPct": 2,
+    "meltingScrapPct": 17,
+    "nonFerrousPct": 4,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 36140000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 156,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c851"
+  },
+  "name": "MV Surat Timberline",
+  "imoNumber": "IMO 9071186",
+  "vesselType": "General Cargo",
+  "flag": "Palau",
+  "buildYear": 1995,
+  "builder": "Shin Kurushima, Japan",
+  "ldt": 5180,
+  "dwt": 17900,
+  "lengthOverall": 144,
+  "beam": 22.8,
+  "draft": 9,
+  "askingPricePerLdt": 40900,
+  "totalAskingPrice": 211862000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Alang Outer Anchorage, Bhavnagar",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Under Tow",
+  "greenPassport": false,
+  "status": "Completed",
+  "imageTheme": "cargo",
+  "imageUrl": "",
+  "description": "Log and general cargo carrier with box-shaped holds and four 25T derricks; recycled with complete GMB clearance.",
+  "specifications": {
+    "mainEngine": "Akasaka-Mitsubishi 6UEC45LA (5,295 kW)",
+    "propeller": "Manganese Bronze 4-Blade (8.8 MT)",
+    "steelGrade": "Japanese Mild Marine Steel Plate",
+    "generators": "2 x Yanmar 6HAL2-DTN"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 65,
+    "stainlessAlloyPct": 3,
+    "meltingScrapPct": 18,
+    "nonFerrousPct": 3,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 12950000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 103,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c852"
+  },
+  "name": "MT Mandvi LNG",
+  "imoNumber": "IMO 9219954",
+  "vesselType": "LPG / LNG Carrier",
+  "flag": "Bermuda",
+  "buildYear": 2003,
+  "builder": "Mitsui E&S, Chiba",
+  "ldt": 23600,
+  "dwt": 74500,
+  "lengthOverall": 288,
+  "beam": 44.2,
+  "draft": 11.6,
+  "askingPricePerLdt": 49800,
+  "totalAskingPrice": 1175280000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Fujairah Anchorage (En Route Alang)",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "gas",
+  "imageUrl": "",
+  "description": "Moss-type spherical LNG carrier featuring four giant aluminum-magnesium alloy cryo spheres—premier non-ferrous & steel yield for Tier-1 Alang yards.",
+  "specifications": {
+    "mainEngine": "Kawasaki Steam Turbine (26,800 kW)",
+    "propeller": "Ni-Al Bronze 5-Blade (33.2 MT)",
+    "steelGrade": "Al-Mg 5083 Cryo Spheres + AH36 Hull Steel",
+    "generators": "2 x Steam Turbine + 1 x Diesel Aux"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 56,
+    "stainlessAlloyPct": 20,
+    "meltingScrapPct": 11,
+    "nonFerrousPct": 3,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 84960000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 347,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-01T01:05:20.930Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c853"
+  },
+  "name": "Tug Bhavnagar Titan",
+  "imoNumber": "IMO 9314410",
+  "vesselType": "Offshore Supply",
+  "flag": "India",
+  "buildYear": 2011,
+  "builder": "Bharati Shipyard, Dabhol",
+  "ldt": 1850,
+  "dwt": 2100,
+  "lengthOverall": 62,
+  "beam": 15.2,
+  "draft": 5.4,
+  "askingPricePerLdt": 0,
+  "totalAskingPrice": 0,
+  "listingCategory": "For Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Tug & Towing Charter",
+    "dailyRateInr": 480000,
+    "monthlyRateInr": 12480000,
+    "securityDepositInr": 1800000,
+    "minRentalDays": 7,
+    "crewIncluded": true,
+    "homePort": "Bhavnagar / Alang Anchorage"
+  },
+  "currentLocation": "Alang Outer Anchorage, Bhavnagar",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "offshore",
+  "imageUrl": "",
+  "description": "80-Ton Bollard Pull ocean-going salvage & beaching tug available for vessel towage across Gulf of Khambhat, Pipavav, and Mumbai.",
+  "specifications": {
+    "mainEngine": "2 x Wartsila 9L26 (6,120 kW Total)",
+    "propeller": "Twin Azimuth Schottel Thrusters",
+    "steelGrade": "Heavy Tug Reinforced Hull",
+    "generators": "2 x Cummins KTA19-DM"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 60,
+    "stainlessAlloyPct": 5,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 4,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 5735000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 129,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c854"
+  },
+  "name": "MV Pipavav Coastal Carrier",
+  "imoNumber": "IMO 9348821",
+  "vesselType": "General Cargo",
+  "flag": "India",
+  "buildYear": 2012,
+  "builder": "Chowgule Shipyard, Goa",
+  "ldt": 2680,
+  "dwt": 6400,
+  "lengthOverall": 108,
+  "beam": 17.6,
+  "draft": 6.4,
+  "askingPricePerLdt": 0,
+  "totalAskingPrice": 0,
+  "listingCategory": "For Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 315000,
+    "monthlyRateInr": 8190000,
+    "securityDepositInr": 1000000,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Pipavav Port, Gujarat"
+  },
+  "currentLocation": "Pipavav Outer Waters, Gujarat",
+  "deliveryPort": "Gujarat & West Coast India Ports",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "cargo",
+  "imageUrl": "",
+  "description": "Coastal steel & project-cargo carrier ideal for transporting Alang re-rolled steel billets and machinery between Bhavnagar, Hazira, and JNPT.",
+  "specifications": {
+    "mainEngine": "MAK 8M25C (2,665 kW)",
+    "propeller": "4-Blade Controllable Pitch",
+    "steelGrade": "Box-Shaped Coastal Cargo Hull",
+    "generators": "2 x Volvo Penta D16"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 65,
+    "stainlessAlloyPct": 3,
+    "meltingScrapPct": 18,
+    "nonFerrousPct": 3,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 6700000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 94,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c855"
+  },
+  "name": "OSV Saurashtra Explorer",
+  "imoNumber": "IMO 9372204",
+  "vesselType": "Offshore Supply",
+  "flag": "India",
+  "buildYear": 2014,
+  "builder": "L&T Shipbuilding, Hazira",
+  "ldt": 2240,
+  "dwt": 3150,
+  "lengthOverall": 74,
+  "beam": 16.8,
+  "draft": 5.9,
+  "askingPricePerLdt": 0,
+  "totalAskingPrice": 0,
+  "listingCategory": "For Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Bareboat Charter",
+    "dailyRateInr": 285000,
+    "monthlyRateInr": 7410000,
+    "securityDepositInr": 1400000,
+    "minRentalDays": 30,
+    "crewIncluded": false,
+    "homePort": "Hazira Port, Surat, Gujarat"
+  },
+  "currentLocation": "Hazira Anchorage, Gujarat",
+  "deliveryPort": "West Coast Offshore Blocks",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "offshore",
+  "imageUrl": "",
+  "description": "DP-2 offshore supply vessel offered on long-term Bareboat Charter for marine survey, diving support, and coastal offshore logistics.",
+  "specifications": {
+    "mainEngine": "2 x Caterpillar 3516C (4,200 kW)",
+    "propeller": "Twin Azimuth + Dual Bow Thrusters",
+    "steelGrade": "DP-2 Offshore Hull Specification",
+    "generators": "3 x Caterpillar C18"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 60,
+    "stainlessAlloyPct": 5,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 4,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 6944000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 117,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c856"
+  },
+  "name": "MV Alang Salvage Barge",
+  "imoNumber": "IMO 9301198",
+  "vesselType": "Bulk Carrier",
+  "flag": "India",
+  "buildYear": 2009,
+  "builder": "Modest Infrastructure, Bhavnagar",
+  "ldt": 3400,
+  "dwt": 8200,
+  "lengthOverall": 116,
+  "beam": 22,
+  "draft": 5.2,
+  "askingPricePerLdt": 0,
+  "totalAskingPrice": 0,
+  "listingCategory": "For Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Voyage Charter",
+    "dailyRateInr": 260000,
+    "monthlyRateInr": 6760000,
+    "securityDepositInr": 850000,
+    "minRentalDays": 10,
+    "crewIncluded": true,
+    "homePort": "Alang-Sosiya, Bhavnagar"
+  },
+  "currentLocation": "Bhavnagar Anchorage, Gujarat",
+  "deliveryPort": "Alang / Kandla / Dahej Corridor",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "bulk",
+  "imageUrl": "",
+  "description": "Self-propelled flat-deck crane & salvage carrier built in Bhavnagar, equipped with a 60T deck crane for heavy marine scrap & salvage lifts.",
+  "specifications": {
+    "mainEngine": "2 x Yanmar 6EY22AW (2,200 kW)",
+    "propeller": "Twin Fixed Pitch Propellers",
+    "steelGrade": "Heavy Strengthened Working Deck",
+    "generators": "2 x Kirloskar Marine DG"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 73,
+    "stainlessAlloyPct": 1,
+    "meltingScrapPct": 14,
+    "nonFerrousPct": 1.5,
+    "weightLossPct": 10.5,
+    "machineryLotValueInr": 6290000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 141,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c857"
+  },
+  "name": "MT Hazira Coastal Tanker",
+  "imoNumber": "IMO 9390047",
+  "vesselType": "Oil Tanker",
+  "flag": "India",
+  "buildYear": 2013,
+  "builder": "Goa Shipyard Limited",
+  "ldt": 4120,
+  "dwt": 9800,
+  "lengthOverall": 124,
+  "beam": 19.6,
+  "draft": 7.4,
+  "askingPricePerLdt": 0,
+  "totalAskingPrice": 0,
+  "listingCategory": "For Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 540000,
+    "monthlyRateInr": 14040000,
+    "securityDepositInr": 2200000,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Kandla / Jamnagar Terminal"
+  },
+  "currentLocation": "Sikka Outer Waters, Gujarat",
+  "deliveryPort": "Kandla / Hazira / Mumbai Coastal",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "tanker",
+  "imageUrl": "",
+  "description": "Double-hull coastal bunker & clean product tanker available on Time Charter with full Indian crew for coastal fuel & marine gas-oil transport.",
+  "specifications": {
+    "mainEngine": "Wartsila 6L32 (3,000 kW)",
+    "propeller": "4-Blade Ni-Al Bronze",
+    "steelGrade": "Double-Hull IRS Class Marine Steel",
+    "generators": "3 x Cummins KTA19-D(M)"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 70,
+    "stainlessAlloyPct": 3,
+    "meltingScrapPct": 14,
+    "nonFerrousPct": 2,
+    "weightLossPct": 11,
+    "machineryLotValueInr": 8652000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 162,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c84c"
+  },
+  "name": "MT Hazira Ethylene",
+  "imoNumber": "IMO 9178820",
+  "vesselType": "LPG / LNG Carrier",
+  "flag": "Isle of Man",
+  "buildYear": 2000,
+  "builder": "Meyer Werft, Germany",
+  "ldt": 7450,
+  "dwt": 14800,
+  "lengthOverall": 158,
+  "beam": 24.4,
+  "draft": 9.5,
+  "askingPricePerLdt": 48200,
+  "totalAskingPrice": 359090000,
+  "listingCategory": "For Sale",
+  "rentalDetails": {
+    "availableForRent": false,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 0,
+    "monthlyRateInr": 0,
+    "securityDepositInr": 0,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Alang / Bhavnagar Anchorage"
+  },
+  "currentLocation": "Dahej Outer Roads, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "gas",
+  "imageUrl": "",
+  "description": "German-built semi-refrigerated ethylene/LPG carrier with stainless steel piping, Sulzer reliquefaction plant, and zero-sludge tanks.",
+  "specifications": {
+    "mainEngine": "MAN B&W 6L50MC (7,980 kW)",
+    "propeller": "Bronze Controllable Pitch (12.4 MT)",
+    "steelGrade": "Nickel-Alloy Cryogenic Tank & German Steel",
+    "generators": "3 x Caterpillar 3508B"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 56,
+    "stainlessAlloyPct": 20,
+    "meltingScrapPct": 11,
+    "nonFerrousPct": 3,
+    "weightLossPct": 10,
+    "machineryLotValueInr": 26820000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 179,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c84d"
+  },
+  "name": "OSV Cambay Anchor",
+  "imoNumber": "IMO 9295512",
+  "vesselType": "Offshore Supply",
+  "flag": "India",
+  "buildYear": 2007,
+  "builder": "ABG Shipyard, Surat",
+  "ldt": 2420,
+  "dwt": 2800,
+  "lengthOverall": 68,
+  "beam": 16,
+  "draft": 5.8,
+  "askingPricePerLdt": 43200,
+  "totalAskingPrice": 104544000,
+  "listingCategory": "Sale & Rent",
+  "rentalDetails": {
+    "availableForRent": true,
+    "charterType": "Time Charter (With Crew)",
+    "dailyRateInr": 360000,
+    "monthlyRateInr": 9360000,
+    "securityDepositInr": 1200000,
+    "minRentalDays": 15,
+    "crewIncluded": true,
+    "homePort": "Bhavnagar Anchorage, Gujarat"
+  },
+  "currentLocation": "Bhavnagar Anchorage, Gujarat",
+  "deliveryPort": "Alang-Sosiya, Gujarat, India",
+  "condition": "Gas Free for Hot Work",
+  "greenPassport": true,
+  "status": "Available",
+  "imageTheme": "offshore",
+  "imageUrl": "",
+  "description": "Platform Supply Vessel (PSV) built in Surat, positioned right outside Bhavnagar for immediate shallow-draft beaching at Alang.",
+  "specifications": {
+    "mainEngine": "2 x Bergen C25:33L6P (3,840 kW)",
+    "propeller": "Twin Azimuth Thrusters",
+    "steelGrade": "Heavy Marine Grade A Plate",
+    "generators": "2 x Cummins KTA38-DM1"
+  },
+  "materialBreakdown": {
+    "rerollablePlatesPct": 60,
+    "stainlessAlloyPct": 5,
+    "meltingScrapPct": 19,
+    "nonFerrousPct": 4,
+    "weightLossPct": 12,
+    "machineryLotValueInr": 7502000
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "viewsCount": 64,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.091Z"
+  },
+  "__v": 0
+}]

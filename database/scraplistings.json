@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b6"
+  },
+  "title": "Japanese AH36 Re-Rollable Hull Steel Plates (12mm–24mm)",
+  "category": "Re-rollable Steel Plates",
+  "sourceVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83a"
+  },
+  "sourceVesselName": "MV Arabian Horizon",
+  "alangPlotNumber": "Plot No. 28, Alang",
+  "quantityLabel": "1,450 MT Lot",
+  "weightMt": 1450,
+  "priceInr": 49500,
+  "unitLabel": "Per MT",
+  "conditionGrade": "Grade-A Straight Plate (Zero Pitting)",
+  "description": "Clean heavy marine deck and side-shell plates ready for Sihor & Bhavnagar rolling mills.",
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "status": "Available",
+  "inquiries": [],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.133Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.133Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b7"
+  },
+  "title": "MAN B&W 6S50MC-C Main Propulsion Diesel Engine (9,480 kW)",
+  "category": "Main Engine & Machinery",
+  "sourceVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83a"
+  },
+  "sourceVesselName": "MV Arabian Horizon",
+  "alangPlotNumber": "Plot No. 28, Alang",
+  "quantityLabel": "1 Complete Assembly + Spares",
+  "weightMt": 245,
+  "priceInr": 28500000,
+  "unitLabel": "Lot Price",
+  "conditionGrade": "Running Condition / Crankshaft Inspected",
+  "description": "Complete 6-cylinder slow-speed marine diesel engine with turbocharger, cylinder heads, and spare liners.",
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "status": "Available",
+  "inquiries": [],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8bb"
+  },
+  "title": "Cryogenic Stainless Steel Cargo Valves & Manifold Piping",
+  "category": "Valves & Piping",
+  "sourceVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83f"
+  },
+  "sourceVesselName": "MT Narmada Gas",
+  "alangPlotNumber": "Plot No. V-7, Sosiya",
+  "quantityLabel": "62 MT SS-316L Lot",
+  "weightMt": 62,
+  "priceInr": 215000,
+  "unitLabel": "Per MT",
+  "conditionGrade": "SS-316L / 304L Sorted Scrap & Valves",
+  "description": "Low-temperature stainless steel cargo valves, flanges, and manifold piping recovered from LPG carrier.",
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c831"
+  },
+  "status": "Available",
+  "inquiries": [],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b8"
+  },
+  "title": "Cu-Ni-Al Bronze 4-Blade Fixed Pitch Propeller",
+  "category": "Propeller & Shaft",
+  "sourceVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83b"
+  },
+  "sourceVesselName": "MT Kathiawar Voyager",
+  "alangPlotNumber": "Plot No. V-7, Sosiya",
+  "quantityLabel": "24.2 MT Single Casting",
+  "weightMt": 24.2,
+  "priceInr": 685000,
+  "unitLabel": "Per MT",
+  "conditionGrade": "Non-Ferrous NAB Alloy (Lab Certified)",
+  "description": "High-purity Nickel-Aluminum Bronze ship propeller ideal for marine reuse or non-ferrous foundry.",
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c831"
+  },
+  "status": "Available",
+  "inquiries": [],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8b9"
+  },
+  "title": "3 x Daihatsu 6DL-20 Marine Auxiliary Generator Sets (600 kW each)",
+  "category": "Generators & Electrical",
+  "sourceVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83e"
+  },
+  "sourceVesselName": "MV Pacific Auto Carrier",
+  "alangPlotNumber": "Plot No. V-7, Sosiya",
+  "quantityLabel": "3 Units (600 kW / 440V)",
+  "weightMt": 42,
+  "priceInr": 4200000,
+  "unitLabel": "Per Unit",
+  "conditionGrade": "Overhauled & Load-Bank Tested",
+  "description": "Reliable Japanese marine diesel generators complete with alternators and control panels.",
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c831"
+  },
+  "status": "Available",
+  "inquiries": [],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c8ba"
+  },
+  "title": "Heavy Stockless Hall Anchors & 78mm Stud-Link Anchor Chains",
+  "category": "Anchors & Chains",
+  "sourceVessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "sourceVesselName": "MV Gulf Meridian",
+  "alangPlotNumber": "Plot No. 84, Alang",
+  "quantityLabel": "2 Anchors + 10 Shackles (275m)",
+  "weightMt": 38,
+  "priceInr": 64000,
+  "unitLabel": "Per MT",
+  "conditionGrade": "IRS Ultrasonic Tested",
+  "description": "Matched pair of heavy marine anchors and high-tensile mooring chain cables.",
+  "seller": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "status": "Reserved",
+  "inquiries": [],
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.134Z"
+  },
+  "__v": 0
+}]

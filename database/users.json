@@ -1,0 +1,132 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "name": "Capt. Vikramaditya Mehta",
+  "email": "owner@oceanguard.com",
+  "password": "$2a$10$gY2TeGCh5n/hXm5k9uKcpOTM.el2pcCzx4vvBO17eAdN3SXvAGN5a",
+  "role": "owner",
+  "companyName": "OceanGuard Maritime Pte. Ltd.",
+  "phone": "+65 6221 8890",
+  "location": "Singapore / Mumbai",
+  "plotNumber": "",
+  "licenseNumber": "IMO-OWN-99421",
+  "isVerified": true,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42c94755e3ab674c831"
+  },
+  "name": "Rajeshbhai Patel",
+  "email": "buyer@shreejiyard.com",
+  "password": "$2a$10$FwYvnjKR3o7U8TPVnhLacOKY3hCmJQvlVxnuKgPF0rCeQO.hMZZzO",
+  "role": "buyer",
+  "companyName": "Shreeji Green Ship Recycling Pvt. Ltd.",
+  "phone": "+91 278 244 8120",
+  "location": "Alang-Sosiya, Bhavnagar, Gujarat",
+  "plotNumber": "Plot No. V-7, Sosiya",
+  "licenseNumber": "GMB-HKC-2026-V7",
+  "isVerified": true,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "name": "Devendra Gohil",
+  "email": "buyer2@bhavnagarsteel.com",
+  "password": "$2a$10$vakhckd2pCo2sbKVvMLeve9Y.eypalDlpX3P2N.mt.xi9vQApEt0e",
+  "role": "buyer",
+  "companyName": "Bhavnagar Marine Recyclers LLP",
+  "phone": "+91 278 244 9045",
+  "location": "Alang, Bhavnagar, Gujarat",
+  "plotNumber": "Plot No. 84, Alang",
+  "licenseNumber": "GMB-SRY-2026-084",
+  "isVerified": true,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "name": "Harshvardhan Jadeja",
+  "email": "broker@gujaratshipbrokers.com",
+  "password": "$2a$10$/3rbJIhalLUFHbFl829N0.AUXnZPXx7jX6e3DitdReNL4j0LcoDqG",
+  "role": "broker",
+  "companyName": "Gujarat Maritime & Demolition Brokers",
+  "phone": "+91 98252 44110",
+  "location": "Waghawadi Road, Bhavnagar, Gujarat",
+  "plotNumber": "",
+  "licenseNumber": "IND-BRK-ALG-402",
+  "isVerified": true,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42c94755e3ab674c834"
+  },
+  "name": "Alang Port Authority Admin",
+  "email": "admin@alangshipconnect.in",
+  "password": "$2a$10$CmcVm11QAP6ELWOgFuybbetoC8Xms8cdCW/s/HJZi/0SzDLnIX5jy",
+  "role": "admin",
+  "companyName": "AlangShip Connect Registry",
+  "phone": "+91 278 242 0100",
+  "location": "Bhavnagar, Gujarat",
+  "plotNumber": "",
+  "licenseNumber": "ASC-ADMIN-001",
+  "isVerified": true,
+  "createdAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:00.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc568fbadfd5113819257"
+  },
+  "name": "Jay Monpara",
+  "email": "madhav@gmail.com",
+  "password": "$2a$10$X3LQbkGDkBNbrfa4CKFOhefMFna7/qsGf1L41Ris1S7wvXizuIR.e",
+  "role": "broker",
+  "companyName": "Madhav LTD",
+  "phone": "9685748574",
+  "location": "Alang-Sosiya, Bhavnagar, Gujarat",
+  "plotNumber": "Plot No - 32, Sosiya",
+  "licenseNumber": "GMB-HKC-2026-32",
+  "isVerified": true,
+  "createdAt": {
+    "$date": "2026-11-30T18:50:16.389Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:50:16.389Z"
+  },
+  "__v": 0
+}]

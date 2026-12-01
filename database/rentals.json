@@ -1,0 +1,86 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c888"
+  },
+  "bookingRef": "ASC-RNT-2026-0201",
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c853"
+  },
+  "renter": {
+    "$oid": "6b0dc42c94755e3ab674c831"
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "charterType": "Tug & Towing Charter",
+  "startDate": {
+    "$date": "2026-12-03T18:45:01.120Z"
+  },
+  "durationDays": 14,
+  "endDate": {
+    "$date": "2026-12-17T18:45:01.120Z"
+  },
+  "dailyRateInr": 480000,
+  "totalRentInr": 6720000,
+  "securityDepositInr": 1800000,
+  "grandTotalInr": 8520000,
+  "originPort": "Fujairah Outer Roads",
+  "destinationRoute": "Alang Plot V-7 Sosiya",
+  "cargoOrPurpose": "Towage of dead vessel to Alang anchorage",
+  "notes": "Need 80T bollard pull towage escort for spring tide beaching.",
+  "ownerRemark": "",
+  "status": "Pending",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.120Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.120Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c889"
+  },
+  "bookingRef": "ASC-RNT-2026-0202",
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c854"
+  },
+  "renter": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "owner": {
+    "$oid": "6b0dc42c94755e3ab674c830"
+  },
+  "broker": {
+    "$oid": "6b0dc42c94755e3ab674c833"
+  },
+  "charterType": "Time Charter (With Crew)",
+  "startDate": {
+    "$date": "2026-12-07T18:45:01.120Z"
+  },
+  "durationDays": 30,
+  "endDate": {
+    "$date": "2027-01-06T18:45:01.120Z"
+  },
+  "dailyRateInr": 315000,
+  "totalRentInr": 9450000,
+  "securityDepositInr": 1000000,
+  "grandTotalInr": 10450000,
+  "originPort": "Bhavnagar / Pipavav Port",
+  "destinationRoute": "Hazira & Mumbai JNPT",
+  "cargoOrPurpose": "Re-rolled steel plates & heavy marine equipment",
+  "notes": "30-day coastal steel shuttle confirmed.",
+  "ownerRemark": "Approved — vessel & crew cleared for Pipavav loading.",
+  "status": "Approved",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.120Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.120Z"
+  },
+  "__v": 0
+}]

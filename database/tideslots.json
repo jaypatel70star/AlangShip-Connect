@@ -1,0 +1,160 @@
+[{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c88d"
+  },
+  "tideName": "Margashirsha Amavasya Spring",
+  "moonPhase": "New Moon Spring",
+  "beachingDate": {
+    "$date": "2026-12-18T18:45:01.121Z"
+  },
+  "highTideTime": "15:10 IST",
+  "tideHeightMeters": 11.1,
+  "windKnots": 8,
+  "maxSafeDraftMeters": 12.8,
+  "plotNumber": "Open Alang Plot Slot",
+  "vessel": null,
+  "reservedBy": null,
+  "status": "Open",
+  "notes": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c88f"
+  },
+  "tideName": "Pausha Amavasya High Swell",
+  "moonPhase": "New Moon Spring",
+  "beachingDate": {
+    "$date": "2027-01-16T18:45:01.121Z"
+  },
+  "highTideTime": "15:35 IST",
+  "tideHeightMeters": 11.3,
+  "windKnots": 10,
+  "maxSafeDraftMeters": 13,
+  "plotNumber": "Open Alang Plot Slot",
+  "vessel": null,
+  "reservedBy": null,
+  "status": "Open",
+  "notes": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c891"
+  },
+  "tideName": "Magha Amavasya Spring Window",
+  "moonPhase": "New Moon Spring",
+  "beachingDate": {
+    "$date": "2027-02-15T18:45:01.121Z"
+  },
+  "highTideTime": "15:20 IST",
+  "tideHeightMeters": 10.9,
+  "windKnots": 9,
+  "maxSafeDraftMeters": 12.4,
+  "plotNumber": "Open Alang Plot Slot",
+  "vessel": null,
+  "reservedBy": null,
+  "status": "Open",
+  "notes": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c88c"
+  },
+  "tideName": "Kartik Purnima Spring Tide",
+  "moonPhase": "Full Moon Spring",
+  "beachingDate": {
+    "$date": "2026-12-04T18:45:01.121Z"
+  },
+  "highTideTime": "14:25 IST",
+  "tideHeightMeters": 10.8,
+  "windKnots": 9,
+  "maxSafeDraftMeters": 12.2,
+  "plotNumber": "Plot No. 84, Alang",
+  "vessel": {
+    "$oid": "6b0dc42d94755e3ab674c83d"
+  },
+  "reservedBy": {
+    "$oid": "6b0dc42c94755e3ab674c832"
+  },
+  "status": "Reserved",
+  "notes": "Reserved for MV Gulf Meridian high-tide beaching",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c88e"
+  },
+  "tideName": "Margashirsha Purnima Spring",
+  "moonPhase": "Full Moon Spring",
+  "beachingDate": {
+    "$date": "2027-01-02T18:45:01.121Z"
+  },
+  "highTideTime": "14:40 IST",
+  "tideHeightMeters": 10.6,
+  "windKnots": 12,
+  "maxSafeDraftMeters": 11.8,
+  "plotNumber": "Open Alang Plot Slot",
+  "vessel": null,
+  "reservedBy": null,
+  "status": "Open",
+  "notes": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b0dc42d94755e3ab674c890"
+  },
+  "tideName": "Pausha Purnima Spring Tide",
+  "moonPhase": "Full Moon Spring",
+  "beachingDate": {
+    "$date": "2027-01-31T18:45:01.121Z"
+  },
+  "highTideTime": "14:55 IST",
+  "tideHeightMeters": 10.5,
+  "windKnots": 11,
+  "maxSafeDraftMeters": 11.5,
+  "plotNumber": "Open Alang Plot Slot",
+  "vessel": null,
+  "reservedBy": null,
+  "status": "Open",
+  "notes": "",
+  "createdAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-30T18:45:01.122Z"
+  },
+  "__v": 0
+}]
